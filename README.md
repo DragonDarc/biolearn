@@ -3,7 +3,7 @@
 แหล่งเรียนรู้วิชาชีววิทยาระดับมัธยมปลาย ที่ออกแบบมาให้เข้าใจง่าย สวยงาม ทันสมัย
 
 ## 🌐 Demo
-[เปิดเว็บ → ](https://dragondrarc.github.io/biolearn)
+[เปิดเว็บ → ](https://dragondarc.github.io/biolearn)
 
 ## 📚 เนื้อหาที่มี
 
