@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 1: เซลล์และการทำงานของเซลล์ — BioLearn</title>
+  <meta name="description" content="เรียนรู้โครงสร้างเซลล์ ออร์แกเนลล์ การลำเลียงสาร เซลล์พืชและเซลล์สัตว์ ม.4-6" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="cell.css" />
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- ─── Navbar ─── -->
+<nav class="navbar" id="navbar">
+  <a href="../index.html" class="navbar-logo">
+    <div class="logo-icon">🧬</div>
+    <span>Bio<span style="color:var(--primary)">Learn</span></span>
+  </a>
+  <ul class="navbar-links">
+    <li><a href="../index.html">หน้าหลัก</a></li>
+    <li><a href="#overview">ภาพรวม</a></li>
+    <li><a href="#structure">โครงสร้าง</a></li>
+    <li><a href="#organelles">ออร์แกเนลล์</a></li>
+    <li><a href="#transport">การลำเลียง</a></li>
+    <li><a href="#compare">เปรียบเทียบ</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- ─── Chapter Hero ─── -->
+<section class="chapter-hero" id="overview">
+  <div class="container">
+    <div class="chapter-hero__inner animate-fade-up">
+      <div class="breadcrumb">
+        <a href="../index.html">🏠 หน้าหลัก</a>
+        <span>›</span>
+        <span>บทที่ 1</span>
+      </div>
+
+      <div class="chapter-badge-row">
+        <span class="badge badge-primary">🔬 บทที่ 1</span>
+        <span class="badge badge-gold">ม.4</span>
+        <span class="badge badge-purple">Cell Biology</span>
+      </div>
+
+      <h1>
+        เซลล์และการทำงาน<br>
+        <span class="gradient-text">ของเซลล์</span>
+      </h1>
+
+      <p class="chapter-intro">
+        เซลล์คือหน่วยพื้นฐานของสิ่งมีชีวิตทุกชนิด ทำความเข้าใจโครงสร้าง ออร์แกเนลล์
+        กระบวนการลำเลียงสาร และความแตกต่างระหว่างเซลล์พืชกับเซลล์สัตว์
+      </p>
+
+      <div class="chapter-toc glass-card">
+        <h4>📋 เนื้อหาในบทเรียนนี้</h4>
+        <div class="toc-grid">
+          <a href="#overview" class="toc-item">
+            <span class="toc-num">01</span>
+            <span>ภาพรวมของเซลล์</span>
+          </a>
+          <a href="#structure" class="toc-item">
+            <span class="toc-num">02</span>
+            <span>โครงสร้างเซลล์</span>
+          </a>
+          <a href="#organelles" class="toc-item">
+            <span class="toc-num">03</span>
+            <span>ออร์แกเนลล์ต่างๆ</span>
+          </a>
+          <a href="#transport" class="toc-item">
+            <span class="toc-num">04</span>
+            <span>การลำเลียงสาร</span>
+          </a>
+          <a href="#compare" class="toc-item">
+            <span class="toc-num">05</span>
+            <span>เซลล์พืช vs สัตว์</span>
+          </a>
+          <a href="#summary" class="toc-item">
+            <span class="toc-num">06</span>
+            <span>สรุป</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Section 1: What is a Cell? ─── -->
+<section class="section" id="overview">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-primary label">💡 พื้นฐาน</span>
+      <h2>เซลล์คืออะไร?</h2>
+      <p>หน่วยที่เล็กที่สุดของสิ่งมีชีวิตที่ยังสามารถทำหน้าที่ได้</p>
+    </div>
+
+    <div class="info-cards grid-3">
+      <div class="info-card glass-card animate-fade-up">
+        <div class="info-card__icon">🔬</div>
+        <h3>ขนาดของเซลล์</h3>
+        <p>โดยทั่วไปมีขนาด <strong style="color:var(--primary)">1–100 ไมโครเมตร (µm)</strong><br>
+        มองไม่เห็นด้วยตาเปล่า ต้องใช้กล้องจุลทรรศน์</p>
+        <div class="info-card__fact">
+          <span>🧪</span> 1 µm = 1/1,000,000 เมตร
+        </div>
+      </div>
+
+      <div class="info-card glass-card animate-fade-up" style="animation-delay:0.1s">
+        <div class="info-card__icon">🌍</div>
+        <h3>ประเภทของเซลล์</h3>
+        <p>สิ่งมีชีวิตบนโลกแบ่งออกเป็น <strong style="color:var(--accent)">2 ประเภทหลัก</strong> ตามโครงสร้างของเซลล์</p>
+        <div class="two-type-row">
+          <div class="type-pill type-pill--pro">
+            <span>🦠</span>
+            <div>
+              <strong>Prokaryote</strong>
+              <small>ไม่มีนิวเคลียสแท้</small>
+            </div>
+          </div>
+          <div class="type-pill type-pill--eu">
+            <span>🔵</span>
+            <div>
+              <strong>Eukaryote</strong>
+              <small>มีนิวเคลียสแท้</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-card glass-card animate-fade-up" style="animation-delay:0.2s">
+        <div class="info-card__icon">📜</div>
+        <h3>ทฤษฎีเซลล์ (Cell Theory)</h3>
+        <p>หลักการสำคัญที่ค้นพบในช่วงปี 1830–1850</p>
+        <ol class="theory-list">
+          <li>สิ่งมีชีวิตทุกชนิดประกอบด้วย<strong>เซลล์</strong></li>
+          <li>เซลล์คือหน่วยพื้นฐานของ<strong>ชีวิต</strong></li>
+          <li>เซลล์ใหม่เกิดจาก<strong>เซลล์เดิม</strong></li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Prokaryote vs Eukaryote comparison -->
+    <div class="compare-banner glass-card animate-fade-up">
+      <div class="compare-banner__side compare-banner__side--pro">
+        <div class="compare-banner__icon">🦠</div>
+        <h3>Prokaryotic Cell<br><small>เซลล์โปรคาริโอต</small></h3>
+        <ul>
+          <li>✅ ไม่มีเยื่อหุ้มนิวเคลียส</li>
+          <li>✅ DNA ลอยอยู่ใน Cytoplasm</li>
+          <li>✅ ไม่มีออร์แกเนลล์ที่มีเยื่อหุ้ม</li>
+          <li>✅ ขนาดเล็กกว่า (1–10 µm)</li>
+          <li>✅ ตัวอย่าง: แบคทีเรีย, สาหร่ายสีเขียวแกมน้ำเงิน</li>
+        </ul>
+      </div>
+      <div class="compare-banner__vs">VS</div>
+      <div class="compare-banner__side compare-banner__side--eu">
+        <div class="compare-banner__icon">🔵</div>
+        <h3>Eukaryotic Cell<br><small>เซลล์ยูคาริโอต</small></h3>
+        <ul>
+          <li>✅ มีเยื่อหุ้มนิวเคลียส</li>
+          <li>✅ DNA อยู่ในนิวเคลียส</li>
+          <li>✅ มีออร์แกเนลล์ครบถ้วน</li>
+          <li>✅ ขนาดใหญ่กว่า (10–100 µm)</li>
+          <li>✅ ตัวอย่าง: พืช, สัตว์, เชื้อรา, โปรโตซัว</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Section 2: Cell Structure ─── -->
+<section class="section section-alt" id="structure">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-purple label">🏗️ โครงสร้าง</span>
+      <h2>โครงสร้างของเซลล์</h2>
+      <p>ส่วนประกอบหลักที่พบในเซลล์ยูคาริโอต คลิกที่แต่ละส่วนเพื่อดูข้อมูล</p>
+    </div>
+
+    <div class="cell-diagram-section">
+      <!-- Interactive Cell Diagram -->
+      <div class="cell-diagram-wrapper">
+        <div class="cell-diagram" id="cell-diagram">
+          <canvas id="cell-canvas" width="500" height="420"></canvas>
+          <!-- Clickable labels overlay -->
+          <div class="cell-label" id="lbl-membrane" style="top:6%;left:50%;transform:translateX(-50%)" data-part="membrane">
+            <span class="cell-label__dot" style="background:#00d4aa"></span>Cell Membrane
+          </div>
+          <div class="cell-label" id="lbl-nucleus" style="top:38%;left:50%;transform:translateX(-50%)" data-part="nucleus">
+            <span class="cell-label__dot" style="background:#7c3aed"></span>Nucleus
+          </div>
+          <div class="cell-label" id="lbl-mito" style="bottom:22%;right:8%" data-part="mitochondria">
+            <span class="cell-label__dot" style="background:#f59e0b"></span>Mitochondria
+          </div>
+          <div class="cell-label" id="lbl-er" style="bottom:30%;left:8%" data-part="er">
+            <span class="cell-label__dot" style="background:#22c55e"></span>ER
+          </div>
+          <div class="cell-label" id="lbl-golgi" style="top:28%;right:5%" data-part="golgi">
+            <span class="cell-label__dot" style="background:#ec4899"></span>Golgi
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Panel -->
+      <div class="cell-info-panel glass-card" id="cell-info-panel">
+        <div class="info-panel-default" id="info-default">
+          <div style="font-size:3rem;margin-bottom:12px">👆</div>
+          <h3>คลิกที่ชื่อส่วนประกอบ</h3>
+          <p>เพื่อดูรายละเอียดของส่วนนั้นๆ</p>
+        </div>
+        <div class="info-panel-content hidden" id="info-content">
+          <div class="info-panel-icon" id="info-icon"></div>
+          <h3 id="info-title"></h3>
+          <div class="info-panel-eng" id="info-eng"></div>
+          <p id="info-desc"></p>
+          <div class="info-panel-function" id="info-function"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Section 3: Organelles ─── -->
+<section class="section" id="organelles">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-gold label">⚙️ ออร์แกเนลล์</span>
+      <h2>ออร์แกเนลล์และหน้าที่</h2>
+      <p>อวัยวะเล็กๆ ภายในเซลล์ แต่ละชนิดมีหน้าที่เฉพาะทาง</p>
+    </div>
+
+    <div class="organelle-list">
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🟣</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>นิวเคลียส <span class="eng">Nucleus</span></h3>
+            <span class="badge badge-purple">ศูนย์ควบคุม</span>
+          </div>
+          <p>ศูนย์กลางควบคุมกิจกรรมทั้งหมดของเซลล์ บรรจุ DNA ซึ่งเป็นแหล่งเก็บข้อมูลทางพันธุกรรม มีเยื่อหุ้มนิวเคลียส 2 ชั้น (Nuclear envelope) มีรูขนาดเล็กเรียกว่า <em>Nuclear pore</em> สำหรับควบคุมการผ่านของสาร</p>
+          <div class="organelle-key-facts">
+            <div class="key-fact"><span>🎯</span><strong>หน้าที่:</strong> ควบคุมการแสดงออกของยีน, สังเคราะห์ RNA</div>
+            <div class="key-fact"><span>📍</span><strong>ภายในมี:</strong> Nucleolus (ผลิต rRNA), Chromatin (DNA + Protein)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#f59e0b,#fb923c)">🔋</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>ไมโทคอนเดรีย <span class="eng">Mitochondria</span></h3>
+            <span class="badge badge-gold">โรงไฟฟ้าเซลล์</span>
+          </div>
+          <p>แหล่งผลิตพลังงาน ATP ผ่านกระบวนการ <em>Cellular Respiration</em> มีเยื่อหุ้ม 2 ชั้น โดยเยื่อหุ้มชั้นในพับเป็น Cristae เพื่อเพิ่มพื้นที่ผิว มี DNA และ Ribosome ของตัวเอง สันนิษฐานว่าวิวัฒนาการมาจากแบคทีเรีย (Endosymbiotic theory)</p>
+          <div class="organelle-key-facts">
+            <div class="key-fact"><span>⚡</span><strong>ผลผลิต:</strong> ATP (Adenosine Triphosphate) — "เงินตราพลังงาน" ของเซลล์</div>
+            <div class="key-fact"><span>🔁</span><strong>กระบวนการ:</strong> Glycolysis → Krebs Cycle → Electron Transport Chain</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#22c55e,#10b981)">🌿</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>คลอโรพลาสต์ <span class="eng">Chloroplast</span></h3>
+            <span class="badge" style="background:rgba(34,197,94,0.15);color:#22c55e;border-color:rgba(34,197,94,0.3)">เฉพาะเซลล์พืช</span>
+          </div>
+          <p>แหล่งสังเคราะห์ด้วยแสง (Photosynthesis) ประกอบด้วย Thylakoid ซ้อนกันเป็น Granum และ Stroma มีสารสี Chlorophyll ดูดซับพลังงานแสง แปลงเป็นพลังงานเคมีสะสมในรูป Glucose</p>
+          <div class="organelle-key-facts">
+            <div class="key-fact"><span>☀️</span><strong>สมการ:</strong> 6CO₂ + 6H₂O + แสง → C₆H₁₂O₆ + 6O₂</div>
+            <div class="key-fact"><span>🎨</span><strong>สีสาร:</strong> Chlorophyll a (เขียวเข้ม), Chlorophyll b (เขียวอ่อน), Carotenoid (เหลือง-ส้ม)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#06b6d4,#0ea5e9)">🏭</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>เอนโดพลาสมิก เรติคูลัม <span class="eng">Endoplasmic Reticulum (ER)</span></h3>
+            <span class="badge badge-primary">ระบบขนส่ง</span>
+          </div>
+          <p>ระบบเยื่อที่ซับซ้อน ทำหน้าที่สังเคราะห์และขนส่งสาร มี 2 ชนิด:</p>
+          <div class="er-types">
+            <div class="er-type">
+              <strong>🔴 Rough ER (เรียบขรุขระ)</strong>
+              <p>มี Ribosome เกาะอยู่ สังเคราะห์โปรตีนที่ต้องส่งออกไปนอกเซลล์</p>
+            </div>
+            <div class="er-type">
+              <strong>⚪ Smooth ER (เรียบ)</strong>
+              <p>ไม่มี Ribosome สังเคราะห์ไขมัน Detoxification กำจัดสารพิษ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#ec4899,#f43f5e)">📦</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>กอลจิแอพพาราตัส <span class="eng">Golgi Apparatus</span></h3>
+            <span class="badge" style="background:rgba(236,72,153,0.15);color:#ec4899;border-color:rgba(236,72,153,0.3)">ไปรษณีย์เซลล์</span>
+          </div>
+          <p>ศูนย์กลางบรรจุและส่งโปรตีนไปยังจุดหมายต่างๆ รับโปรตีนจาก ER มาปรับแต่ง (Glycosylation) และบรรจุใน Vesicle เพื่อส่งออกนอกเซลล์ หรือไปยังออร์แกเนลล์อื่น</p>
+          <div class="organelle-key-facts">
+            <div class="key-fact"><span>📬</span><strong>ขั้นตอน:</strong> Cis face (รับ) → Processing → Trans face (ส่งออก)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#64748b,#94a3b8)">⚫</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>ไลโซโซม <span class="eng">Lysosome</span></h3>
+            <span class="badge" style="background:rgba(100,116,139,0.2);color:#94a3b8;border-color:rgba(100,116,139,0.3)">ระบบย่อย</span>
+          </div>
+          <p>ถุงบรรจุเอนไซม์สำหรับย่อยสลายสาร มีสภาพเป็นกรด (pH ~4.8) เพื่อให้เอนไซม์ทำงานได้ดี ทำหน้าที่กำจัดออร์แกเนลล์เสื่อมสภาพ (Autophagy) และย่อยสลายสิ่งแปลกปลอม</p>
+        </div>
+      </div>
+
+      <div class="organelle-item glass-card animate-fade-up">
+        <div class="organelle-icon" style="background:linear-gradient(135deg,#a16207,#d97706)">🔴</div>
+        <div class="organelle-body">
+          <div class="organelle-header">
+            <h3>ไรโบโซม <span class="eng">Ribosome</span></h3>
+            <span class="badge badge-gold">ผลิตโปรตีน</span>
+          </div>
+          <p>ออร์แกเนลล์ที่เล็กที่สุด ไม่มีเยื่อหุ้ม ทำหน้าที่สังเคราะห์โปรตีน (Translation) ประกอบด้วย 2 subunit: หน่วยเล็ก (Small subunit) และหน่วยใหญ่ (Large subunit) อ่าน mRNA เพื่อสร้างโปรตีน</p>
+          <div class="organelle-key-facts">
+            <div class="key-fact"><span>📍</span><strong>พบที่:</strong> ลอยอิสระใน Cytoplasm หรือเกาะบน Rough ER</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── Section 4: Cell Transport ─── -->
+<section class="section section-alt" id="transport">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-primary label">🚚 การลำเลียง</span>
+      <h2>การลำเลียงสารผ่านเยื่อหุ้มเซลล์</h2>
+      <p>เซลล์ควบคุมการเข้า-ออกของสารด้วยกลไกต่างๆ</p>
+    </div>
+
+    <div class="transport-section">
+
+      <!-- Passive Transport -->
+      <div class="transport-group animate-fade-up">
+        <div class="transport-group__header">
+          <div class="transport-group__icon" style="background:rgba(0,212,170,0.1);color:var(--primary);border-color:rgba(0,212,170,0.3)">🟢</div>
+          <div>
+            <h3>การลำเลียงแบบ Passive (ไม่ใช้พลังงาน)</h3>
+            <p>สารเคลื่อนที่ตามความเข้มข้น จากมาก → น้อย</p>
+          </div>
+        </div>
+        <div class="transport-cards grid-3">
+          <div class="transport-card glass-card">
+            <div class="transport-card__icon">💧</div>
+            <h4>Diffusion<br><small>การแพร่</small></h4>
+            <p>การเคลื่อนที่ของโมเลกุลจากบริเวณที่มีความเข้มข้นสูงไปต่ำ ไม่ต้องใช้พลังงานและโปรตีนช่วย</p>
+            <div class="transport-example">
+              <span>📝</span> เช่น O₂ เข้าเซลล์, CO₂ ออกเซลล์
+            </div>
+          </div>
+          <div class="transport-card glass-card">
+            <div class="transport-card__icon">🌊</div>
+            <h4>Osmosis<br><small>ออสโมซิส</small></h4>
+            <p>การแพร่ของ<strong>น้ำ</strong>ผ่านเยื่อเลือกผ่าน จากบริเวณที่มีน้ำมาก (Hypotonic) ไปน้อย (Hypertonic)</p>
+            <div class="transport-example">
+              <span>📝</span> น้ำในเซลล์เม็ดเลือดแดงในน้ำเกลือ
+            </div>
+          </div>
+          <div class="transport-card glass-card">
+            <div class="transport-card__icon">🚪</div>
+            <h4>Facilitated Diffusion<br><small>การแพร่อาศัยตัวพา</small></h4>
+            <p>การแพร่ที่อาศัย Protein ช่วยพา ไม่ต้องใช้พลังงาน แต่จำเพาะกับสารนั้นๆ</p>
+            <div class="transport-example">
+              <span>📝</span> กลูโคสเข้าเซลล์ผ่าน GLUT
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Transport -->
+      <div class="transport-group animate-fade-up">
+        <div class="transport-group__header">
+          <div class="transport-group__icon" style="background:rgba(245,158,11,0.1);color:var(--accent);border-color:rgba(245,158,11,0.3)">⚡</div>
+          <div>
+            <h3>การลำเลียงแบบ Active (ใช้พลังงาน ATP)</h3>
+            <p>สารเคลื่อนที่ทวนความเข้มข้น จากน้อย → มาก</p>
+          </div>
+        </div>
+        <div class="transport-cards grid-3">
+          <div class="transport-card glass-card">
+            <div class="transport-card__icon">🔋</div>
+            <h4>Active Transport<br><small>การลำเลียงแบบใช้พลังงาน</small></h4>
+            <p>ใช้ ATP เป็นพลังงาน อาศัย Protein (Pump) ในการขนส่งสารทวนความเข้มข้น</p>
+            <div class="transport-example">
+              <span>📝</span> Sodium-Potassium Pump (Na⁺/K⁺ ATPase)
+            </div>
+          </div>
+          <div class="transport-card glass-card">
+            <div class="transport-card__icon">🫧</div>
+            <h4>Endocytosis<br><small>การนำสารเข้าเซลล์</small></h4>
+            <p>เซลล์ล้อมรอบสารและสร้าง Vesicle นำเข้ามาภายในเซลล์</p>
+            <div class="transport-example">
+              <span>🔵</span> Phagocytosis (กลืนของแข็ง)<br>
+              <span>🟡</span> Pinocytosis (กลืนของเหลว)
+            </div>
+          </div>
+          <div class="transport-card glass-card">
+            <div class="transport-card__icon">💨</div>
+            <h4>Exocytosis<br><small>การนำสารออกเซลล์</small></h4>
+            <p>Vesicle รวมกับเยื่อหุ้มเซลล์ปล่อยสารออกนอกเซลล์</p>
+            <div class="transport-example">
+              <span>📝</span> การหลั่งฮอร์โมน, การขับสารพิษ
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Osmosis Interactive -->
+    <div class="osmosis-demo glass-card animate-fade-up">
+      <h3 style="margin-bottom:8px">🧪 จำสูตรง่ายๆ: ออสโมซิส</h3>
+      <p style="margin-bottom:20px;font-size:0.95rem">ผลที่เกิดกับเซลล์เมื่ออยู่ในสารละลายต่างๆ</p>
+      <div class="osmosis-grid">
+        <div class="osmosis-case osmosis-case--hypo">
+          <div class="cell-visual cell-visual--swelled">🫐</div>
+          <strong>Hypotonic</strong>
+          <p>น้ำเข้าเซลล์มาก → เซลล์บวม (Turgid)</p>
+          <div class="arrow-in">น้ำเข้า ←</div>
+        </div>
+        <div class="osmosis-case osmosis-case--iso">
+          <div class="cell-visual">🔵</div>
+          <strong>Isotonic</strong>
+          <p>น้ำเข้า-ออกสมดุล → เซลล์ปกติ</p>
+          <div class="arrow-both">⇄ สมดุล</div>
+        </div>
+        <div class="osmosis-case osmosis-case--hyper">
+          <div class="cell-visual cell-visual--shrunk">🫙</div>
+          <strong>Hypertonic</strong>
+          <p>น้ำออกจากเซลล์ → เซลล์ฝ่อ (Plasmolysis)</p>
+          <div class="arrow-out">→ น้ำออก</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Section 5: Plant vs Animal Cell ─── -->
+<section class="section" id="compare">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-gold label">🌿 เปรียบเทียบ</span>
+      <h2>เซลล์พืช vs เซลล์สัตว์</h2>
+      <p>ความเหมือนและความแตกต่างที่ต้องจำ</p>
+    </div>
+
+    <div class="vs-table-wrapper glass-card animate-fade-up">
+      <table class="vs-table">
+        <thead>
+          <tr>
+            <th>ลักษณะ / Feature</th>
+            <th class="plant-col">🌿 เซลล์พืช<br><small>Plant Cell</small></th>
+            <th class="animal-col">🐾 เซลล์สัตว์<br><small>Animal Cell</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Cell Wall</strong><br><small>ผนังเซลล์</small></td>
+            <td class="plant-col has-it">✅ มี (เซลลูโลส)</td>
+            <td class="animal-col no-it">❌ ไม่มี</td>
+          </tr>
+          <tr>
+            <td><strong>Chloroplast</strong><br><small>คลอโรพลาสต์</small></td>
+            <td class="plant-col has-it">✅ มี</td>
+            <td class="animal-col no-it">❌ ไม่มี</td>
+          </tr>
+          <tr>
+            <td><strong>Large Central Vacuole</strong><br><small>แวคิวโอลขนาดใหญ่</small></td>
+            <td class="plant-col has-it">✅ มี (ขนาดใหญ่)</td>
+            <td class="animal-col partial">⚠️ มีขนาดเล็ก</td>
+          </tr>
+          <tr>
+            <td><strong>Centriole</strong><br><small>เซนทริโอล</small></td>
+            <td class="plant-col no-it">❌ ไม่มี</td>
+            <td class="animal-col has-it">✅ มี</td>
+          </tr>
+          <tr>
+            <td><strong>Lysosome</strong><br><small>ไลโซโซม</small></td>
+            <td class="plant-col no-it">❌ พบน้อย</td>
+            <td class="animal-col has-it">✅ มี</td>
+          </tr>
+          <tr>
+            <td><strong>Shape</strong><br><small>รูปร่าง</small></td>
+            <td class="plant-col has-it">สี่เหลี่ยม (คงรูป)</td>
+            <td class="animal-col partial">ไม่แน่นอน (เปลี่ยนได้)</td>
+          </tr>
+          <tr>
+            <td><strong>Nucleus</strong><br><small>นิวเคลียส</small></td>
+            <td class="plant-col has-it">✅ มี (ถูกดันข้างๆ)</td>
+            <td class="animal-col has-it">✅ มี (ตรงกลาง)</td>
+          </tr>
+          <tr>
+            <td><strong>Mitochondria</strong><br><small>ไมโทคอนเดรีย</small></td>
+            <td class="plant-col has-it">✅ มี</td>
+            <td class="animal-col has-it">✅ มี</td>
+          </tr>
+          <tr>
+            <td><strong>Ribosome</strong><br><small>ไรโบโซม</small></td>
+            <td class="plant-col has-it">✅ มี</td>
+            <td class="animal-col has-it">✅ มี</td>
+          </tr>
+          <tr>
+            <td><strong>ER & Golgi</strong><br><small>ER และ Golgi</small></td>
+            <td class="plant-col has-it">✅ มี</td>
+            <td class="animal-col has-it">✅ มี</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="memory-tip glass-card animate-fade-up">
+      <h4>💡 เทคนิคจำ: ของที่เซลล์พืชมีเพิ่ม = "C V W"</h4>
+      <div class="memory-pills">
+        <div class="memory-pill">
+          <strong>C</strong>hloroplast<br>
+          <small>สังเคราะห์แสง</small>
+        </div>
+        <div class="memory-pill">
+          <strong>V</strong>acuole<br>
+          <small>กักเก็บน้ำ</small>
+        </div>
+        <div class="memory-pill">
+          <strong>W</strong>all<br>
+          <small>ผนังเซลล์</small>
+        </div>
+      </div>
+      <p style="margin-top:16px;font-size:0.95rem;color:var(--text-secondary)">
+        และเซลล์สัตว์มีเพิ่ม = "<strong style="color:var(--accent)">Centriole</strong>" + "<strong style="color:var(--accent)">Lysosome</strong>"
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Section 6: Summary ─── -->
+<section class="section section-alt" id="summary">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-primary label">📝 สรุป</span>
+      <h2>สรุปเนื้อหาบทที่ 1</h2>
+      <p>ประเด็นสำคัญที่ต้องจำสำหรับการสอบ</p>
+    </div>
+
+    <div class="summary-grid">
+      <div class="summary-card glass-card animate-fade-up">
+        <div class="summary-card__num">01</div>
+        <h4>ทฤษฎีเซลล์</h4>
+        <p>สิ่งมีชีวิตทุกชนิดประกอบด้วยเซลล์, เซลล์คือหน่วยพื้นฐาน, เซลล์ใหม่มาจากเซลล์เดิม</p>
+      </div>
+      <div class="summary-card glass-card animate-fade-up" style="animation-delay:0.1s">
+        <div class="summary-card__num">02</div>
+        <h4>Prokaryote vs Eukaryote</h4>
+        <p>โปรคาริโอตไม่มีนิวเคลียสแท้, ยูคาริโอตมีเยื่อหุ้มนิวเคลียสและออร์แกเนลล์ครบ</p>
+      </div>
+      <div class="summary-card glass-card animate-fade-up" style="animation-delay:0.2s">
+        <div class="summary-card__num">03</div>
+        <h4>ออร์แกเนลล์หลัก</h4>
+        <p>Nucleus ควบคุม, Mitochondria ผลิต ATP, Chloroplast สังเคราะห์แสง, Ribosome สร้างโปรตีน</p>
+      </div>
+      <div class="summary-card glass-card animate-fade-up" style="animation-delay:0.3s">
+        <div class="summary-card__num">04</div>
+        <h4>การลำเลียงสาร</h4>
+        <p>Passive (Diffusion, Osmosis, Facilitated) ไม่ใช้ ATP | Active (Pump, Endo/Exocytosis) ใช้ ATP</p>
+      </div>
+      <div class="summary-card glass-card animate-fade-up" style="animation-delay:0.4s">
+        <div class="summary-card__num">05</div>
+        <h4>เซลล์พืชมีพิเศษ</h4>
+        <p>Cell Wall, Chloroplast, Large Vacuole</p>
+      </div>
+      <div class="summary-card glass-card animate-fade-up" style="animation-delay:0.5s">
+        <div class="summary-card__num">06</div>
+        <h4>เซลล์สัตว์มีพิเศษ</h4>
+        <p>Centriole (สำหรับแบ่งเซลล์), Lysosome ขนาดใหญ่</p>
+      </div>
+    </div>
+
+    <div class="nav-chapter animate-fade-up">
+      <a href="../index.html" class="btn btn-outline">← กลับหน้าหลัก</a>
+      <div class="nav-chapter__next glass-card">
+        <span class="badge" style="background:rgba(100,116,139,0.2);color:#64748b;border-color:#64748b44">🔒 เร็วๆ นี้</span>
+        <span>บทที่ 2: การแบ่งเซลล์ →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="container">
+    <p>🧬 <strong>BioLearn</strong> — บทที่ 1: เซลล์และการทำงานของเซลล์ | <a href="../index.html">← กลับหน้าหลัก</a></p>
+  </div>
+</footer>
+
+<script src="../main.js"></script>
+<script src="cell.js"></script>
+</body>
+</html>

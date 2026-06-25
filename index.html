@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioLearn — สื่อการเรียนรู้ชีววิทยา ม.ปลาย</title>
+  <meta name="description" content="แหล่งเรียนรู้วิชาชีววิทยาระดับมัธยมปลาย เข้าใจง่าย สวยงาม ทันสมัย" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+<!-- Background Canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- ─── Navbar ─── -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="navbar-logo">
+    <div class="logo-icon">🧬</div>
+    <span>Bio<span style="color:var(--primary)">Learn</span></span>
+  </a>
+  <ul class="navbar-links">
+    <li><a href="#chapters" class="active">บทเรียน</a></li>
+    <li><a href="#about">เกี่ยวกับ</a></li>
+  </ul>
+</nav>
+
+<!-- ─── Hero Section ─── -->
+<main>
+<section class="hero-section" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge badge-primary">🔬 ชีววิทยา ม.4–6</span>
+        <span class="badge badge-purple">✨ เข้าใจง่าย</span>
+      </div>
+
+      <h1 class="hero-title animate-fade-up" style="animation-delay:0.1s">
+        เรียนรู้ <span class="gradient-text">ชีววิทยา</span><br>
+        ในแบบที่ <span class="gradient-text-gold">สนุกกว่าเดิม</span>
+      </h1>
+
+      <p class="hero-desc animate-fade-up" style="animation-delay:0.2s">
+        สื่อการเรียนรู้วิชาชีววิทยาระดับมัธยมปลาย ที่ออกแบบมาให้เข้าใจง่าย
+        ด้วยภาพประกอบสวยงาม ไดอะแกรมเชิงโต้ตอบ และเนื้อหาครบถ้วนตามหลักสูตร
+      </p>
+
+      <div class="hero-actions animate-fade-up" style="animation-delay:0.3s">
+        <a href="#chapters" class="btn btn-primary">
+          <span>🚀</span> เริ่มเรียนเลย
+        </a>
+        <a href="#about" class="btn btn-outline">
+          <span>📖</span> รู้จักเรามากขึ้น
+        </a>
+      </div>
+
+      <div class="hero-stats animate-fade-up" style="animation-delay:0.4s">
+        <div class="stat-item">
+          <span class="stat-num">8+</span>
+          <span class="stat-label">บทเรียน</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">ฟรี</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">ม.4–6</span>
+          <span class="stat-label">ระดับชั้น</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DNA Visual -->
+    <div class="hero-visual animate-fade-up" style="animation-delay:0.2s">
+      <div class="dna-container">
+        <canvas id="dna-canvas" width="340" height="500"></canvas>
+        <div class="cell-float cell-1">🦠</div>
+        <div class="cell-float cell-2">🔬</div>
+        <div class="cell-float cell-3">🧪</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Chapters Section ─── -->
+<section class="section" id="chapters">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge badge-primary label">📚 บทเรียนทั้งหมด</span>
+      <h2>เลือกหัวข้อที่อยากเรียน</h2>
+      <p>เนื้อหาครบถ้วนตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน พ.ศ. 2551 (ปรับปรุง 2560)</p>
+    </div>
+
+    <div class="chapters-grid">
+
+      <!-- Chapter 1 — Cell (ACTIVE) -->
+      <a href="chapters/cell.html" class="chapter-card chapter-card--active glass-card">
+        <div class="chapter-card__header">
+          <div class="chapter-icon">🔬</div>
+          <div class="chapter-meta">
+            <span class="badge badge-primary">บทที่ 1</span>
+            <span class="badge badge-gold">✅ พร้อมแล้ว</span>
+          </div>
+        </div>
+        <h3>เซลล์และการทำงานของเซลล์</h3>
+        <p>โครงสร้างเซลล์ ออร์แกเนลล์ เยื่อหุ้มเซลล์ และกระบวนการต่างๆ ในเซลล์</p>
+        <div class="chapter-card__footer">
+          <div class="chapter-topics">
+            <span>🧫 โครงสร้างเซลล์</span>
+            <span>⚡ การลำเลียงสาร</span>
+            <span>🌿 เซลล์พืช vs สัตว์</span>
+          </div>
+          <div class="chapter-arrow">→</div>
+        </div>
+      </a>
+
+      <!-- Chapters 2–8 (Coming Soon) -->
+      <div class="chapter-card chapter-card--soon glass-card">
+        <div class="chapter-card__header">
+          <div class="chapter-icon chapter-icon--dim">🔁</div>
+          <div class="chapter-meta">
+            <span class="badge badge-purple">บทที่ 2</span>
+            <span class="badge" style="background:rgba(100,116,139,0.2);color:#64748b;border-color:#64748b44">🔒 เร็วๆ นี้</span>
+          </div>
+        </div>
+        <h3>การแบ่งเซลล์</h3>
+        <p>Mitosis, Meiosis และบทบาทในการสืบพันธุ์</p>
+        <div class="chapter-card__footer">
+          <div class="chapter-topics">
+            <span>🔄 Mitosis</span>
+            <span>🧬 Meiosis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter-card chapter-card--soon glass-card">
+        <div class="chapter-card__header">
+          <div class="chapter-icon chapter-icon--dim">🧬</div>
+          <div class="chapter-meta">
+            <span class="badge badge-purple">บทที่ 3</span>
+            <span class="badge" style="background:rgba(100,116,139,0.2);color:#64748b;border-color:#64748b44">🔒 เร็วๆ นี้</span>
+          </div>
+        </div>
+        <h3>พันธุกรรม</h3>
+        <p>การถ่ายทอดลักษณะทางพันธุกรรม กฎของเมนเดล</p>
+        <div class="chapter-card__footer">
+          <div class="chapter-topics">
+            <span>🟢 ยีน</span>
+            <span>📊 Punnett Square</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter-card chapter-card--soon glass-card">
+        <div class="chapter-card__header">
+          <div class="chapter-icon chapter-icon--dim">🌿</div>
+          <div class="chapter-meta">
+            <span class="badge badge-purple">บทที่ 4</span>
+            <span class="badge" style="background:rgba(100,116,139,0.2);color:#64748b;border-color:#64748b44">🔒 เร็วๆ นี้</span>
+          </div>
+        </div>
+        <h3>ระบบนิเวศ</h3>
+        <p>ห่วงโซ่อาหาร วัฏจักรสาร การไหลของพลังงาน</p>
+        <div class="chapter-card__footer">
+          <div class="chapter-topics">
+            <span>🌳 ห่วงโซ่อาหาร</span>
+            <span>♻️ วัฏจักร</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── About Section ─── -->
+<section class="section section-dark" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text animate-fade-up">
+        <span class="badge badge-primary label">💡 เกี่ยวกับเรา</span>
+        <h2>ทำไมต้อง <span class="gradient-text">BioLearn?</span></h2>
+        <p style="margin-bottom:20px">
+          BioLearn ออกแบบมาเพื่อแก้ปัญหาชีววิทยาที่ดูซับซ้อน ด้วยการนำเสนอด้วยภาพ
+          อินโฟกราฟิก และไดอะแกรมเชิงโต้ตอบ ทำให้เข้าใจง่ายยิ่งขึ้น
+        </p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-icon">🎨</div>
+            <div>
+              <h4>ภาพประกอบสวยงาม</h4>
+              <p>ไดอะแกรมและภาพประกอบที่ออกแบบมาเป็นพิเศษ ช่วยให้จำได้นาน</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <h4>เข้าใจง่าย ตรงประเด็น</h4>
+              <p>เนื้อหากระชับ อธิบายเป็นขั้นตอน พร้อมตัวอย่างใกล้ตัว</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <div>
+              <h4>รองรับทุกอุปกรณ์</h4>
+              <p>ใช้งานได้ทั้งมือถือ แท็บเล็ต และคอมพิวเตอร์</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual animate-fade-up" style="animation-delay:0.2s">
+        <div class="about-card-stack">
+          <div class="about-float-card glass-card">
+            <div style="font-size:2.5rem;margin-bottom:8px">🔬</div>
+            <h4>Cell Biology</h4>
+            <p style="font-size:0.9rem">โครงสร้างและการทำงานของเซลล์</p>
+            <div class="progress-bar" style="margin-top:12px">
+              <div class="progress-bar-fill" style="width:100%"></div>
+            </div>
+            <p style="font-size:0.75rem;color:var(--primary);margin-top:6px">✅ เปิดให้เรียนแล้ว</p>
+          </div>
+          <div class="about-float-card about-float-card--2 glass-card">
+            <div style="font-size:2.5rem;margin-bottom:8px">🧬</div>
+            <h4>Genetics</h4>
+            <p style="font-size:0.9rem">พันธุกรรมและการถ่ายทอด</p>
+            <div class="progress-bar" style="margin-top:12px">
+              <div class="progress-bar-fill" style="width:20%"></div>
+            </div>
+            <p style="font-size:0.75rem;color:var(--text-muted);margin-top:6px">🔒 กำลังพัฒนา</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="container">
+    <p>🧬 <strong>BioLearn</strong> — สื่อการเรียนรู้วิชาชีววิทยา ม.ปลาย | สร้างด้วย <span>❤️</span> เพื่อนักเรียนทุกคน</p>
+  </div>
+</footer>
+</main>
+
+<script src="main.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
